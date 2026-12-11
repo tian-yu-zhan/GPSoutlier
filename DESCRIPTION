@@ -12,3 +12,5 @@ Imports: ggplot2, ggrepel, forcats, RColorBrewer, graphics
 Config/testthat/edition: 3
 Suggests: 
     testthat (>= 3.0.0)
+URL: https://github.com/tian-yu-zhan/GPSoutlier
+BugReports: https://github.com/tian-yu-zhan/GPSoutlier/issues
