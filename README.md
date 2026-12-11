@@ -9,6 +9,13 @@
 The goal of GPSoutlier is to implement the method of multivariate
 Graphical Platform with Simulation-Calibration (GPS) for outlier detection.
 
+## Installation
+
+``` r
+library(devtools)
+devtools::install_github("tian-yu-zhan/GPSoutlier")
+```
+
 ## Example
 
 This is a toy example of implementing GPS:
