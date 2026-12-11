@@ -6,8 +6,7 @@
 <!-- badges: start -->
 <!-- badges: end -->
 
-The goal of GPSoutlier is to implement the method of multivariate
-Graphical Platform with Simulation-Calibration (GPS) for outlier detection.
+This R package implements the method of multivariate Graphical Platform with Simulation-Calibration (GPS) for outlier detection.
 
 ## Installation
 
